@@ -1,3 +1,5 @@
+
+
 # manga-downloader-pdf
 
 Manga downloader made in python to create pdf volumes. The pdfs has been tested on kindle and it's working.
@@ -32,7 +34,7 @@ Check [official requests documentation](http://docs.python-requests.org/en/maste
 
 `$ pip install fpdf`
 
-`$ pip install image`
+`$ pip install Pillow`
 
 Check [official fpdf documentation](https://pyfpdf.readthedocs.io/en/latest/) if needed.
 
